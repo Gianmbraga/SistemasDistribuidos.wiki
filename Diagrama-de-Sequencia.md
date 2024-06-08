@@ -4,3 +4,4 @@
 ***
 
 # Vizualizar Extrato de Venda
+![ExportarDiagrama](https://github.com/Gianmbraga/SistemasDistribuidos/assets/125613344/dfc5462a-246d-4db6-bea1-cf984ca3c4c1)
