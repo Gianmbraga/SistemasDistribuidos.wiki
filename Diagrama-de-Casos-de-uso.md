@@ -32,6 +32,7 @@
 - 8.1. Usuário aceita adicionar mais items
 - 8.2. Volta para o fluxo principal etapa 2.
 
+***
 
 # Visualizar extrato de venda
 
