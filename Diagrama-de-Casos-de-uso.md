@@ -2,7 +2,7 @@
 
 ![image](https://github.com/Gianmbraga/SistemasDistribuidos/assets/125613344/dcd47a8d-e5da-40c9-aa6e-6f8b25007956)
 
-# Especificações de casod e uso
+# Especificações dos Casos e Uso
 ## Realizar compra
 
 **Objetivo:** O usuário deseja comprar um produto online.
