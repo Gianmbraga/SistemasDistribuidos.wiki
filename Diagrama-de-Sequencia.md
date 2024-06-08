@@ -1,1 +1,1 @@
-Diagrama de Sequencia
+# Realizar Compra
