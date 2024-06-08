@@ -3,7 +3,7 @@
 ![image](https://github.com/Gianmbraga/SistemasDistribuidos/assets/125613344/dcd47a8d-e5da-40c9-aa6e-6f8b25007956)
 
 # Especificações dos Casos e Uso
-## Realizar compra
+## Realizar compra - UC_01
 
 **Objetivo:** O usuário deseja comprar um produto online.
 
@@ -38,7 +38,7 @@
 
 ***
 
-## Visualizar extrato de venda
+## Visualizar extrato de venda - UC_02
 
 **Objetivo:** O usuário deseja visualizar o extrato de compras.
 
