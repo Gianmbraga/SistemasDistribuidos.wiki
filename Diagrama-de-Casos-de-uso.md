@@ -29,7 +29,7 @@
 8. Sistema pergunta se Usuário quer adicionar mais item.
 9. Usuário nega para adicionar mais item
 10. Sistema envia os produtos do carrinho para o sistema.
-11. Sistema processa o processa o pedido do Usuário.
+11. Sistema processa o pedido do Usuário.
 12. Sistema retorna para o usuário se a compra foi efetuada com sucesso ou não.
 
 **Fluxo Secundário:**
